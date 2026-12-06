@@ -1,13 +1,24 @@
-# M4S 合并工具 | [For English](https://github.com/MaxMiksa/M4S-Merger-Tools/blob/main/README.md)
+<p align="center">
+  <img src="assets/banners/m4s-merger-hero.png" alt="M4S 合并工具 — 内置 FFmpeg 的便携桌面端 M4S/MP4/MP3 音视频合并工具" width="100%" />
+</p>
 
-![License](https://img.shields.io/badge/License-MIT-yellow.svg) ![Python](https://img.shields.io/badge/Python-3.7%2B-blue) ![customtkinter](https://img.shields.io/badge/customtkinter-%E2%89%A55.2.0-2b8cbe) ![Pillow](https://img.shields.io/badge/Pillow-%E2%89%A510.0.0-1f77b4) ![PyInstaller](https://img.shields.io/badge/PyInstaller-%E2%89%A56.0.0-e34f26)
+<p align="center">
+  <img alt="License" src="https://img.shields.io/badge/License-MIT-yellow.svg" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.7%2B-blue" />
+  <img alt="customtkinter" src="https://img.shields.io/badge/customtkinter-%E2%89%A55.2.0-2b8cbe" />
+  <img alt="Pillow" src="https://img.shields.io/badge/Pillow-%E2%89%A510.0.0-1f77b4" />
+  <img alt="PyInstaller" src="https://img.shields.io/badge/PyInstaller-%E2%89%A56.0.0-e34f26" />
+  &nbsp;
+  <a href="README.md"><img alt="English" src="https://img.shields.io/badge/English-1f2937" /></a>
+</p>
 
-✅ **图形化界面 | 下载后直接使用 | 无需使用cmd | 无需预安装FFmpeg | 免费**  
-✅ **视频合并 | 音频合并 | 音视频合并 (混流)**   
-✅ **.M4S | .MP4 | .MP3**    
+<p align="center">
+  <strong>M4S 合并工具 — 图形化界面、内置 FFmpeg、下载即用的桌面端 <code>.M4S</code> / <code>.MP4</code> / <code>.MP3</code> 合并混流工具。</strong>
+  <br />
+  🌐 <strong>在线版</strong>：<a href="https://github.com/MaxMiksa/M4S-Merger-Tools-Web">M4S-Merger-Tools-Web</a> &nbsp;·&nbsp; 🖥️ <strong>离线桌面版</strong>：<a href="https://github.com/MaxMiksa/M4S-Merger-Tools">M4S-Merger-Tools</a>
+</p>
 
-🌐 在线版（即点即用） ➡️ 网页对应版本 | https://github.com/MaxMiksa/M4S-Merger-Tools-Web  
-🖥️ 离线版（可随身携带） ➡️ 本仓库 | https://github.com/MaxMiksa/M4S-Merger-Tools
+---
 
 <img src="Presentation/v1.3.0/Presentation%20Video-%20v1.3.0.gif" 
      alt="M4S Merger Tools v1.3.0 " 

@@ -1,13 +1,24 @@
-# M4S Merger Tools | [中文](https://github.com/MaxMiksa/M4S-Merger-Tools/blob/main/README-zh.md)
+<p align="center">
+  <img src="assets/banners/m4s-merger-hero.png" alt="M4S Merger Tools — Portable GUI for M4S, MP4 & MP3 merging with built-in FFmpeg" width="100%" />
+</p>
 
-![License](https://img.shields.io/badge/License-MIT-yellow.svg) ![Python](https://img.shields.io/badge/Python-3.7%2B-blue) ![customtkinter](https://img.shields.io/badge/customtkinter-%E2%89%A55.2.0-2b8cbe) ![Pillow](https://img.shields.io/badge/Pillow-%E2%89%A510.0.0-1f77b4) ![PyInstaller](https://img.shields.io/badge/PyInstaller-%E2%89%A56.0.0-e34f26)
+<p align="center">
+  <img alt="License" src="https://img.shields.io/badge/License-MIT-yellow.svg" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.7%2B-blue" />
+  <img alt="customtkinter" src="https://img.shields.io/badge/customtkinter-%E2%89%A55.2.0-2b8cbe" />
+  <img alt="Pillow" src="https://img.shields.io/badge/Pillow-%E2%89%A510.0.0-1f77b4" />
+  <img alt="PyInstaller" src="https://img.shields.io/badge/PyInstaller-%E2%89%A56.0.0-e34f26" />
+  &nbsp;
+  <a href="README-zh.md"><img alt="中文说明" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-1f2937" /></a>
+</p>
 
-✅ **Graphical User Interface (GUI) | Portable (Download & Run) | No Command Line (CLI) | Built-in FFmpeg | Free**  
-✅ **Video Merging | Audio Merging | Audio & Video Muxing**  
-✅ **.M4S | .MP4 | .MP3**  
+<p align="center">
+  <strong>M4S Merger Tools — Portable Windows GUI with built-in FFmpeg for <code>.M4S</code>, <code>.MP4</code>, and <code>.MP3</code> merging &amp; muxing.</strong>
+  <br />
+  🌐 <strong>Online</strong>: <a href="https://github.com/MaxMiksa/M4S-Merger-Tools-Web">M4S-Merger-Tools-Web</a> &nbsp;·&nbsp; 🖥️ <strong>Offline</strong>: <a href="https://github.com/MaxMiksa/M4S-Merger-Tools">M4S-Merger-Tools</a>
+</p>
 
-🌐 **Online** Version (Click-to-Run) ➡️ Web Counterpart | https://github.com/MaxMiksa/M4S-Merger-Tools-Web  
-🖥️ **Offline** Version (Portable) ➡️ This Repo | https://github.com/MaxMiksa/M4S-Merger-Tools
+---
 
 <img src="Presentation/v1.3.0/Presentation%20Video-%20v1.3.0.gif" 
      alt="M4S Merger Tools v1.3.0 " 
